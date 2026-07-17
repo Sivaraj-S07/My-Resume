@@ -1,0 +1,16 @@
+# Only used if you deploy frontend/dist to an Apache server (e.g. a VPS or
+# shared hosting) instead of Vercel/Netlify. Not needed on Vercel/Netlify -
+# vercel.json / _redirects already handle it there.
+#
+# Without this, a direct request to /admin (or any deep link) 404s because
+# Apache looks for a real file/folder called "admin" and finds none. This
+# rewrites every non-file request back to index.html so React Router can
+# take over client-side, exactly like the Vite dev server does locally.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>

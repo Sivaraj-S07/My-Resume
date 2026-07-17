@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0B1220" />
+    <meta name="author" content="Sivaraj S" />
+    <meta
+      name="description"
+      content="Sivaraj S — Full Stack Web Developer based in Tamil Nadu, India. Portfolio featuring GeoServe, a geo-based services marketplace, and Hair Return Naturals, an Ayurvedic e-commerce platform."
+    />
+    <meta name="keywords" content="Sivaraj, Full Stack Developer, React Developer, Node.js, Portfolio, GeoServe, Anna University" />
+    <link rel="canonical" href="https://sivaraj-portfolio.vercel.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sivaraj S — Full Stack Web Developer" />
+    <meta
+      property="og:description"
+      content="Full stack web developer building geo-aware marketplaces and e-commerce platforms. See GeoServe and Hair Return Naturals."
+    />
+    <meta property="og:url" content="https://sivaraj-portfolio.vercel.app/" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Sivaraj S — Full Stack Web Developer" />
+    <meta
+      name="twitter:description"
+      content="Full stack web developer building geo-aware marketplaces and e-commerce platforms."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Loaded as a <link> (not a CSS @import) so the browser can fetch it in
+         parallel with the app bundle instead of discovering it only after
+         index.css has already downloaded and been parsed. -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+
+    <title>Sivaraj S — Full Stack Web Developer</title>
+    <script>
+      // Apply saved/preferred theme before paint to avoid a flash of the wrong theme
+      try {
+        var stored = localStorage.getItem('sivaraj-portfolio-theme')
+        if (stored === 'light') {
+          document.documentElement.classList.remove('dark')
+        } else {
+          document.documentElement.classList.add('dark')
+        }
+      } catch (e) {
+        document.documentElement.classList.add('dark')
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
